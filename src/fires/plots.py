@@ -110,10 +110,41 @@ def seasonal_profile(w: pd.DataFrame) -> plt.Figure:
     return fig
 
 
+def chirps_precip_weekly(w: pd.DataFrame) -> plt.Figure:
+    """Hotspots, monthly rainfall and the departure of its 3-month total from the usual one."""
+    usual = w["precip_3m"].groupby((w.index + pd.Timedelta(days=3)).month).transform("mean")
+    anomaly = w["precip_3m"] - usual
+    fig, (ax, ax2, ax3) = plt.subplots(3, 1, figsize=(11, 8), sharex=True,
+                                       gridspec_kw={"hspace": 0.3})
+    ax.plot(w.index, w["hotspots"], color=INK, lw=1.4)
+    ax.set_title("Fire hotspots per week, Bolivia")
+    ax.set_ylabel("hotspots / week")
+    _thousands(ax)
+
+    ax2.plot(w.index, w["precip_mm"], color=BLUE, lw=1.4, label="month")
+    ax2.plot(w.index, w["precip_3m"], color=INK, lw=1.4, label="3-month total")
+    ax2.set_title("CHIRPS precipitation, Bolivia average (monthly values on weeks)", fontsize=11)
+    ax2.set_ylabel("mm")
+    ax2.set_ylim(top=w["precip_3m"].max() * 1.3)
+    ax2.legend(loc="upper right", ncols=2)
+
+    ax3.axhline(0, color=INK_2, lw=0.8)
+    ax3.fill_between(w.index, anomaly, 0, where=anomaly < 0, interpolate=True, color=ORANGE, lw=0,
+                     label="drier than usual")
+    ax3.fill_between(w.index, anomaly, 0, where=anomaly >= 0, interpolate=True, color=BLUE, lw=0,
+                     label="wetter than usual")
+    ax3.set_title("3-month total minus its 2012–2025 mean for the same calendar month", fontsize=11)
+    ax3.set_ylabel("mm")
+    ax3.set_ylim(bottom=anomaly.min() * 1.6)
+    ax3.legend(loc="lower left", ncols=2)
+    return fig
+
+
 def main() -> None:
     w = pd.read_parquet(PROCESSED)
     FIGURES.mkdir(parents=True, exist_ok=True)
-    for name, make in [("weekly_series", weekly_series), ("seasonal_profile", seasonal_profile)]:
+    for name, make in [("weekly_series", weekly_series), ("seasonal_profile", seasonal_profile),
+                       ("chirps_precip_weekly", chirps_precip_weekly)]:
         path = FIGURES / f"{name}.png"
         make(w).savefig(path)
         print(f"saved {path.relative_to(ROOT)}")
