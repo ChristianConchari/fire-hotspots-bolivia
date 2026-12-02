@@ -12,9 +12,16 @@ import pandas as pd
 
 from fires.backtest import RESULTS, load_series, rolling_origin
 from fires.metrics import metrics_by_horizon
-from fires.models import make_fourier_arima, make_fourier_arima_oni, seasonal_naive
+from fires.models import (
+    ONI_LAG_WEEKS,
+    make_fourier_arima,
+    make_fourier_arima_oni,
+    make_fourier_arima_oni_precip,
+    seasonal_naive,
+)
 
-ONI_LAG_WEEKS = 34
+# chosen on 2012-2020 only (results/precip_lag_selection.csv, lowest AIC)
+PRECIP_FEATURE, PRECIP_LAG_WEEKS = "precip_3m", 43
 
 MODELS = {
     "seasonal_naive": seasonal_naive,
@@ -22,6 +29,9 @@ MODELS = {
     "fourier_arima012": make_fourier_arima(2, (0, 1, 2), "n"),
     # lag chosen on 2012-2020 only (results/oni_lag_selection.csv, lowest AIC)
     "fourier_arima012_oni": make_fourier_arima_oni(2, (0, 1, 2), "n", lag_weeks=ONI_LAG_WEEKS),
+    "fourier_arima012_oni_precip": make_fourier_arima_oni_precip(
+        2, (0, 1, 2), "n", PRECIP_FEATURE, PRECIP_LAG_WEEKS
+    ),
 }
 
 

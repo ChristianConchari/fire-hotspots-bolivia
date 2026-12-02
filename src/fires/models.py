@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+from collections.abc import Callable
+from dataclasses import dataclass
+
 import numpy as np
 import pandas as pd
 
@@ -61,22 +64,89 @@ def regular_series(y: pd.Series) -> pd.Series:
 PUBLICATION_DELAY_WEEKS = 9  # ONI of a month is published ~1 month after it ends (~8-9 weeks)
 MAX_H = 12
 ONI_LAG_CANDIDATES = (21, 26, 34, 43)  # weeks (~5, 6, 8, 10 months); all >= MAX_H + delay
+ONI_LAG_WEEKS = 34  # chosen on 2012-2020 only (results/oni_lag_selection.csv, lowest AIC)
+
+# CHIRPS v2.0 final monthly is released ~3 weeks after month-end, and the month of a week's
+# Thursday can end up to ~4 weeks after that week: 9 weeks is conservative.
+PRECIP_PUBLICATION_DELAY_WEEKS = 9
+PRECIP_FEATURES = ("precip_3m", "precip_6m")
+PRECIP_LAG_CANDIDATES = (21, 26, 34, 43)
+PRECIP_SCALE = 100.0  # mm per unit of the precipitation regressor (numerical stability)
+
+
+def _lagged_exog(
+    series: pd.Series,
+    index: pd.DatetimeIndex,
+    lag_weeks: int,
+    delay_weeks: int,
+    origin: pd.Timestamp | None,
+    name: str,
+) -> pd.Series:
+    """series(week - lag_weeks) for each week in ``index``.
+
+    With ``origin`` given, only values published by then count: series(w) is usable at origin
+    t iff w <= t - delay_weeks. Anything later is treated as missing (NaN), so the caller
+    cannot see it. Weeks whose lagged value is unavailable come back NaN.
+    """
+    src = pd.DatetimeIndex(index) - WEEK * lag_weeks
+    vals = series.reindex(src).to_numpy(dtype=float)
+    if origin is not None:
+        vals = np.where(src <= origin - WEEK * delay_weeks, vals, np.nan)
+    return pd.Series(vals, index=pd.DatetimeIndex(index), name=name)
 
 
 def lagged_oni_exog(
     oni: pd.Series, index: pd.DatetimeIndex, lag_weeks: int, origin: pd.Timestamp | None = None
 ) -> pd.Series:
-    """ONI used for each week in ``index``: oni(week - lag_weeks).
+    """ONI used for each week in ``index``: oni(week - lag_weeks), see ``_lagged_exog``."""
+    return _lagged_exog(oni, index, lag_weeks, PUBLICATION_DELAY_WEEKS, origin, "oni_lag")
 
-    With ``origin`` given, only values published by then count: oni(w) is usable at origin t
-    iff w <= t - PUBLICATION_DELAY_WEEKS. Anything later is treated as missing (NaN), so
-    the caller cannot see it. Weeks whose lagged ONI is unavailable come back NaN.
+
+def lagged_precip_exog(
+    precip: pd.Series, index: pd.DatetimeIndex, lag_weeks: int, origin: pd.Timestamp | None = None
+) -> pd.Series:
+    """Precipitation regressor: precip(week - lag_weeks) / PRECIP_SCALE, see ``_lagged_exog``.
+
+    ``precip`` is in mm, so coefficients of this regressor are per 100 mm.
     """
-    src = pd.DatetimeIndex(index) - WEEK * lag_weeks
-    vals = oni.reindex(src).to_numpy(dtype=float)
-    if origin is not None:
-        vals = np.where(src <= origin - WEEK * PUBLICATION_DELAY_WEEKS, vals, np.nan)
-    return pd.Series(vals, index=pd.DatetimeIndex(index), name="oni_lag")
+    return _lagged_exog(precip / PRECIP_SCALE, index, lag_weeks, PRECIP_PUBLICATION_DELAY_WEEKS,
+                        origin, "precip_lag")
+
+
+@dataclass(frozen=True)
+class LaggedRegressor:
+    column: str  # column of the processed weekly table
+    lag_weeks: int
+    delay_weeks: int  # publication delay
+    build: Callable[..., pd.Series]  # lagged_oni_exog or lagged_precip_exog
+    series: pd.Series | None = None  # None: read the column from the processed table
+
+
+def _oni_regressor(lag_weeks: int, oni: pd.Series | None) -> LaggedRegressor:
+    return LaggedRegressor("oni", lag_weeks, PUBLICATION_DELAY_WEEKS, lagged_oni_exog, oni)
+
+
+def _exog_frames(
+    regressors: tuple[LaggedRegressor, ...], train: pd.Series, idx: pd.DatetimeIndex
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(training, forecast) regressor frames, using only values published at the origin."""
+    origin, h = train.index[-1], len(idx)
+    past, future = [], []
+    for reg in regressors:
+        if h + reg.delay_weeks > reg.lag_weeks:
+            raise ValueError(f"{reg.column}: lag_weeks={reg.lag_weeks} too short for h={h}: "
+                             f"needs >= {h + reg.delay_weeks}")
+        series = reg.series
+        if series is None:
+            from fires.weekly import PROCESSED
+
+            series = pd.read_parquet(PROCESSED)[reg.column]
+        past.append(reg.build(series, train.index, reg.lag_weeks, origin))
+        fc = reg.build(series, idx, reg.lag_weeks, origin)
+        if fc.isna().any():
+            raise ValueError(f"{reg.column} not yet published for a forecast week")
+        future.append(fc)
+    return pd.concat(past, axis=1), pd.concat(future, axis=1)
 
 
 def fit_sarimax(y: pd.Series, K: int, order, trend: str, seasonal_order=(0, 0, 0, 0),
@@ -121,32 +191,20 @@ def resid_stats(res) -> tuple[float, float]:
     return float(np.mean(np.exp(e))), float(np.var(e))
 
 
-def _make_factory(K: int, order, trend: str, oni: pd.Series | None, lag_weeks: int | None):
+def _make_factory(K: int, order, trend: str, regressors: tuple[LaggedRegressor, ...] = ()):
     fitlog: list[dict] = []
-    state = {"oni": oni}
 
     def fit_forecast(train: pd.Series, h: int) -> pd.DataFrame:
         """Columns: y_log (log1p-scale mean), duan (smearing factor), sigma2 (resid variance)."""
         idx = future_index(train, h)
-        origin = train.index[-1]
-        entry = {"origin": origin, "converged": False, "error": ""}
+        entry = {"origin": train.index[-1], "converged": False, "error": ""}
         fitlog.append(entry)
         nan = np.full(h, np.nan)
         out = {"y_log": nan, "duan": nan, "sigma2": nan}
         try:
             extra = fexog = None
-            if lag_weeks is not None:
-                if h + PUBLICATION_DELAY_WEEKS > lag_weeks:
-                    raise ValueError(f"lag_weeks={lag_weeks} too short for h={h}: needs "
-                                     f">= {h + PUBLICATION_DELAY_WEEKS}")
-                if state["oni"] is None:
-                    from fires.weekly import PROCESSED
-
-                    state["oni"] = pd.read_parquet(PROCESSED)["oni"]
-                extra = lagged_oni_exog(state["oni"], train.index, lag_weeks, origin).to_frame()
-                fexog = lagged_oni_exog(state["oni"], idx, lag_weeks, origin).to_frame()
-                if fexog.isna().any().any():
-                    raise ValueError("ONI not yet published for a forecast week")
+            if regressors:
+                extra, fexog = _exog_frames(regressors, train, idx)
             res = fit_sarimax(train, K, order, trend, extra_exog=extra)
             entry["converged"] = bool(res.mle_retvals.get("converged", False))
             parts = [fourier_terms(idx, K)] if K > 0 else []
@@ -172,7 +230,12 @@ def make_fourier_arima(K: int, order, trend: str):
     convergence flag and any exception. A non-converged fit is still used; a failed fit
     returns NaN forecasts.
     """
-    return _make_factory(K, order, trend, None, None)
+    return _make_factory(K, order, trend)
+
+
+def _check_lag(lag_weeks: int, delay_weeks: int) -> None:
+    if lag_weeks < MAX_H + delay_weeks:
+        raise ValueError(f"lag_weeks must be >= {MAX_H + delay_weeks} (no leakage)")
 
 
 def make_fourier_arima_oni(K: int, order, trend: str, lag_weeks: int, oni: pd.Series | None = None):
@@ -183,6 +246,29 @@ def make_fourier_arima_oni(K: int, order, trend: str, lag_weeks: int, oni: pd.Se
     Values after t - 9 weeks are masked and never reach the model. ``oni`` is a weekly
     series (default: the ``oni`` column of the processed weekly table).
     """
-    if lag_weeks < MAX_H + PUBLICATION_DELAY_WEEKS:
-        raise ValueError(f"lag_weeks must be >= {MAX_H + PUBLICATION_DELAY_WEEKS} (no leakage)")
-    return _make_factory(K, order, trend, oni, lag_weeks)
+    _check_lag(lag_weeks, PUBLICATION_DELAY_WEEKS)
+    return _make_factory(K, order, trend, (_oni_regressor(lag_weeks, oni),))
+
+
+def make_fourier_arima_oni_precip(
+    K: int,
+    order,
+    trend: str,
+    feature: str,
+    precip_lag_weeks: int,
+    oni: pd.Series | None = None,
+    precip: pd.Series | None = None,
+):
+    """B + ONI (lag ONI_LAG_WEEKS) + accumulated precipitation lagged ``precip_lag_weeks``.
+
+    ``feature`` is one of PRECIP_FEATURES; the regressor enters the model divided by
+    PRECIP_SCALE (units of 100 mm). Precipitation after origin - PRECIP_PUBLICATION_DELAY_WEEKS
+    is masked, so the lag must be >= 21 for h <= 12. ``oni`` and ``precip`` (mm) are weekly
+    series (default: the columns of the processed weekly table).
+    """
+    if feature not in PRECIP_FEATURES:
+        raise ValueError(f"unknown precipitation feature {feature!r}")
+    _check_lag(precip_lag_weeks, PRECIP_PUBLICATION_DELAY_WEEKS)
+    rain = LaggedRegressor(feature, precip_lag_weeks, PRECIP_PUBLICATION_DELAY_WEEKS,
+                           lagged_precip_exog, precip)
+    return _make_factory(K, order, trend, (_oni_regressor(ONI_LAG_WEEKS, oni), rain))
