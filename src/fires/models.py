@@ -177,17 +177,23 @@ def fit_sarimax(y: pd.Series, K: int, order, trend: str, seasonal_order=(0, 0, 0
         return mod.fit(disp=False, maxiter=200)
 
 
-def resid_stats(res) -> tuple[float, float]:
-    """(Duan smearing factor, residual variance) of the in-sample one-step residuals.
-
-    Residuals come from the training sample only (burn-in and missing weeks dropped), so
-    they are available at the origin. Both are on the log1p scale.
-    """
+def one_step_residuals(res) -> pd.Series:
+    """In-sample one-step residuals of a fit, burn-in and missing weeks dropped."""
     # Burn-in counts from the first OBSERVED week (the ONI model has a NaN prefix, where the
     # diffuse initial residual would otherwise slip in and blow up mean(exp(e))).
     first = int(np.argmax(np.isfinite(np.asarray(res.model.endog, dtype=float).ravel())))
-    e = np.asarray(res.resid, dtype=float)[first + res.loglikelihood_burn :]
-    e = e[np.isfinite(e)]
+    skip = first + res.loglikelihood_burn
+    e = res.resid.iloc[skip:]
+    return e[np.isfinite(e)]
+
+
+def resid_stats(res) -> tuple[float, float]:
+    """(Duan smearing factor, residual variance) of ``one_step_residuals``.
+
+    Residuals come from the training sample only, so they are available at the origin. Both
+    are on the log1p scale.
+    """
+    e = one_step_residuals(res).to_numpy()
     return float(np.mean(np.exp(e))), float(np.var(e))
 
 
