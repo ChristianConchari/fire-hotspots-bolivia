@@ -1,4 +1,1278 @@
 {
+  "data/raw/chirps/chirps-v2.0.2011.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.01.tif.gz",
+    "bytes": 14465149,
+    "sha256": "aa5d6947fc10fdeab5b6050260890c2e4771a7ca54a072bc485c8896ad1143f3",
+    "downloaded_at": "2026-12-02T17:35:30+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.02.tif.gz",
+    "bytes": 14533192,
+    "sha256": "5f0801852f832f2b167518d903bdfd0f190a3a9ad805aadb646b24b8fef00a0b",
+    "downloaded_at": "2026-12-02T17:35:45+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.03.tif.gz",
+    "bytes": 14522222,
+    "sha256": "eeee941822724df64cff41990c3c8ed9c8981851b1eec2e7375efbb5be78641f",
+    "downloaded_at": "2026-12-02T17:35:43+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.04.tif.gz",
+    "bytes": 14521278,
+    "sha256": "9f425582e07024a9b48cb64305b0fd64d58ff97c1abe83c501c5a6391ceaf54b",
+    "downloaded_at": "2026-12-02T17:35:31+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.05.tif.gz",
+    "bytes": 14543566,
+    "sha256": "d8681e86d174eb20e5cc5b9a7eb21c3201c2e1f5e9bdbb581f44659856b4e819",
+    "downloaded_at": "2026-12-02T17:35:48+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.06.tif.gz",
+    "bytes": 14617400,
+    "sha256": "3ff1b65b8eb9a42d5f16f752a8f09a36f56b47471687dcabcca45cefa3b454a0",
+    "downloaded_at": "2026-12-02T17:35:50+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.07.tif.gz",
+    "bytes": 14680246,
+    "sha256": "b0c68952078ac1eebd05f2debe6e310b2e6f8f3aa5c27b6c264af52ce6c9b255",
+    "downloaded_at": "2026-12-02T17:35:46+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.08.tif.gz",
+    "bytes": 14657354,
+    "sha256": "518c7687f373ec41e8aaa1f99090f0a6865aa69df15904808c4514b1091435a1",
+    "downloaded_at": "2026-12-02T17:35:48+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.09.tif.gz",
+    "bytes": 14631946,
+    "sha256": "c7c51bae4e30d80b415750188cab01452cdffd9b88a75c11f2b085a75bcb576f",
+    "downloaded_at": "2026-12-02T17:36:04+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.10.tif.gz",
+    "bytes": 14557050,
+    "sha256": "b7ab4b304fcb39d791d329a79ef0bea4a8f5ad5b9e0156cb3a21043ca1277896",
+    "downloaded_at": "2026-12-02T17:35:58+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.11.tif.gz",
+    "bytes": 14577431,
+    "sha256": "d1ef1a0f299b5ec0b5727e8c98d1cc48a408880584c1ae3883173f7969e6f922",
+    "downloaded_at": "2026-12-02T17:36:21+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2011.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2011.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2011.12.tif.gz",
+    "bytes": 14589786,
+    "sha256": "5b3b68adb2a8545cf098a6beaecd6c55bb521e9d6971227c67e369a97ff6141f",
+    "downloaded_at": "2026-12-02T17:36:06+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.01.tif.gz",
+    "bytes": 14495683,
+    "sha256": "5c99e0512e396c5197d6cdea0620d04eac948ca98d1226acf286c0a4763be1f6",
+    "downloaded_at": "2026-12-02T17:36:24+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.02.tif.gz",
+    "bytes": 14566724,
+    "sha256": "bf2334c50e7baa8b9b3d951397131ff0229b29d74b4c93947733db4abb755fea",
+    "downloaded_at": "2026-12-02T17:36:09+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.03.tif.gz",
+    "bytes": 14528959,
+    "sha256": "9ea0117b4d4340194b37cf9c2908e5c2a3b2815ffdbe115a92714caa31d5920b",
+    "downloaded_at": "2026-12-02T17:36:14+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.04.tif.gz",
+    "bytes": 14520161,
+    "sha256": "c22091e6ae1f2fcdff1b2b52eba1f5c09d2cafce643d2c3e471e26f326a7f8b3",
+    "downloaded_at": "2026-12-02T17:36:14+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.05.tif.gz",
+    "bytes": 14545043,
+    "sha256": "118ed8ef0596bbb9e2a1f493b48703e9f432533ea69ec361d31b567f575760ba",
+    "downloaded_at": "2026-12-02T17:36:46+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.06.tif.gz",
+    "bytes": 14622465,
+    "sha256": "2230222640cb904a5c9766c6d4ee4bce4406ef9e213f444d43a3e114c2a79ddb",
+    "downloaded_at": "2026-12-02T17:36:37+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.07.tif.gz",
+    "bytes": 14661300,
+    "sha256": "ae2b99091c14cf7dc5e1b180f40a7a5dfefb1217974b6d50752a8f7a6c991811",
+    "downloaded_at": "2026-12-02T17:36:23+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.08.tif.gz",
+    "bytes": 14641112,
+    "sha256": "3a27788886199cd025b29dc6d2da81f30b2d0d5fbab8cc39fd360ee11651ba87",
+    "downloaded_at": "2026-12-02T17:36:33+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.09.tif.gz",
+    "bytes": 14639508,
+    "sha256": "4f7b7f0f9a6b35fdc97c7692e462f792dee282ec497969262c76f6c05355785d",
+    "downloaded_at": "2026-12-02T17:36:47+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.10.tif.gz",
+    "bytes": 14570875,
+    "sha256": "f839903e3920fb9342a7d1f05e65edb06811e67b82f60e8ddf5a4cb6f78c40cd",
+    "downloaded_at": "2026-12-02T17:36:32+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.11.tif.gz",
+    "bytes": 14528536,
+    "sha256": "d8f18276180eec8fe8190b0d197295f9cb7eb06a67e0fe1c407000037a4b26fb",
+    "downloaded_at": "2026-12-02T17:36:52+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2012.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2012.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2012.12.tif.gz",
+    "bytes": 14540711,
+    "sha256": "f5fc7ab4c4553bdb0645a2b8e25bebd11322373c318dbd3ac9224825fba7f9bf",
+    "downloaded_at": "2026-12-02T17:37:02+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.01.tif.gz",
+    "bytes": 14427748,
+    "sha256": "c9a221ed7ccbe8494ff704c636a63ac2d81f583e59af9825286789adb9269dcf",
+    "downloaded_at": "2026-12-02T17:36:41+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.02.tif.gz",
+    "bytes": 14533434,
+    "sha256": "943a89724937ce789a18c8cbdd2e4911f9c370b5fa588c63ec7aa8e444707584",
+    "downloaded_at": "2026-12-02T17:36:56+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.03.tif.gz",
+    "bytes": 14460207,
+    "sha256": "3cfdceac8157df4f4fd9db7a4b06598363e7dd4ddc36cf8ff09809dd851f6924",
+    "downloaded_at": "2026-12-02T17:36:50+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.04.tif.gz",
+    "bytes": 14461103,
+    "sha256": "ab90b321237a9cdcc21ee38e8b6d4cd05e45ac25328a5e9a571b37f4c76a01db",
+    "downloaded_at": "2026-12-02T17:37:13+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.05.tif.gz",
+    "bytes": 14570731,
+    "sha256": "9e5115fc7295f7b4c990d41cf5959f5576e51a7f8e8aa8c54211db26bed9be9c",
+    "downloaded_at": "2026-12-02T17:37:23+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.06.tif.gz",
+    "bytes": 14587404,
+    "sha256": "1f57b6649fdb5dffd330a44926f7c67e29fe49c94cb64b95bc8d6ff1ef848818",
+    "downloaded_at": "2026-12-02T17:37:02+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.07.tif.gz",
+    "bytes": 14618221,
+    "sha256": "1583c9ff2359add84632cb84d803c7bc9a76f45c4b37c2140754fecec0d5040c",
+    "downloaded_at": "2026-12-02T17:37:28+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.08.tif.gz",
+    "bytes": 14590936,
+    "sha256": "14540a383b56a410ff116bf587eb02e7f56808ba3c6e0d58a16fdc47e8ebd59e",
+    "downloaded_at": "2026-12-02T17:37:16+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.09.tif.gz",
+    "bytes": 14528856,
+    "sha256": "248078faa9efd21a6fbee72701203e9a7bd427baa3a485396824f60cac39aa14",
+    "downloaded_at": "2026-12-02T17:37:18+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.10.tif.gz",
+    "bytes": 14557436,
+    "sha256": "6272c4928861635592af12e87797f189bd956a3c7d2dc3d21fb0d954936d0c40",
+    "downloaded_at": "2026-12-02T17:37:11+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.11.tif.gz",
+    "bytes": 14537569,
+    "sha256": "709ae0b04ae0127f660f6cfb13eeae7814cbcd25752206dff66e7b5e9e30403d",
+    "downloaded_at": "2026-12-02T17:37:41+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2013.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2013.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2013.12.tif.gz",
+    "bytes": 14529532,
+    "sha256": "dc4d738007c6f1291d8a8d667e6c248b3c8aa02479c5b46db021661c8b111240",
+    "downloaded_at": "2026-12-02T17:37:39+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.01.tif.gz",
+    "bytes": 14434613,
+    "sha256": "4d6ba712a6d797508e13cebc42f2345d40081d5ab473149721a204892241ef7a",
+    "downloaded_at": "2026-12-02T17:37:41+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.02.tif.gz",
+    "bytes": 14522359,
+    "sha256": "0130900c4405eef8e27a56a90cf43c351e3a520dde86fa4620bc6a20b6a914ae",
+    "downloaded_at": "2026-12-02T17:37:37+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.03.tif.gz",
+    "bytes": 14482737,
+    "sha256": "6177dd6b0c983998270b9ef2b4c300ff411752cd7a3399a566d82899c49eea39",
+    "downloaded_at": "2026-12-02T17:37:49+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.04.tif.gz",
+    "bytes": 14457202,
+    "sha256": "0ecb148953eadeb0c9dbe693313d939136ef470cdc9aa324742838233b1fe77f",
+    "downloaded_at": "2026-12-02T17:37:36+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.05.tif.gz",
+    "bytes": 14494299,
+    "sha256": "5bb7b1f14fb9b14ce73041c72695e7035083dfee9978665fd64e1a708c125ce5",
+    "downloaded_at": "2026-12-02T17:37:55+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.06.tif.gz",
+    "bytes": 14591121,
+    "sha256": "eae4a8466e9a02adc9de2c78038f27bf32671111a01747dd835c78d3bf8f2b9b",
+    "downloaded_at": "2026-12-02T17:37:52+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.07.tif.gz",
+    "bytes": 14638349,
+    "sha256": "d9baaf20a28b91fed5c354c89f12bfefc593a27203c74e674fa553cc3603b24a",
+    "downloaded_at": "2026-12-02T17:38:18+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.08.tif.gz",
+    "bytes": 14586427,
+    "sha256": "7ce288676ffe3779488da401481a583db3756961edc5b62cf7449dd54038d413",
+    "downloaded_at": "2026-12-02T17:38:02+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.09.tif.gz",
+    "bytes": 14565712,
+    "sha256": "b3f4b1a9e10ede91d4e9fccb2dc7746106b3458edc4f847da26527b46a56c5e5",
+    "downloaded_at": "2026-12-02T17:38:16+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.10.tif.gz",
+    "bytes": 14520385,
+    "sha256": "be29530155c8d0a450e4b6d2d4063dec076e050e6cb92f9f21dc85b95ad66a1b",
+    "downloaded_at": "2026-12-02T17:37:58+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.11.tif.gz",
+    "bytes": 14539666,
+    "sha256": "a65f9c23b7a9d3d7ebe1bbe56bbd67a4038bc8c420947090a772cf4063c722f7",
+    "downloaded_at": "2026-12-02T17:38:11+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2014.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2014.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2014.12.tif.gz",
+    "bytes": 14545711,
+    "sha256": "130d0d97995618e58b6769c9b8ab852b92fe861b7a81ca1ec05337651330c32b",
+    "downloaded_at": "2026-12-02T17:38:12+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.01.tif.gz",
+    "bytes": 14454607,
+    "sha256": "607edb881a29283889cbe53c8abc7ba35e067fb9b8fb5a0bc737af4beddab0da",
+    "downloaded_at": "2026-12-02T17:38:11+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.02.tif.gz",
+    "bytes": 14507734,
+    "sha256": "a6343fc49ae088630948b405775bef110841a4a37fad1475925e339a143edccf",
+    "downloaded_at": "2026-12-02T17:38:18+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.03.tif.gz",
+    "bytes": 14458508,
+    "sha256": "be0849c03d55a7f97140e0d9e4be747d10d9b5d1714a2eaf0ee4e476d91d6b03",
+    "downloaded_at": "2026-12-02T17:38:39+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.04.tif.gz",
+    "bytes": 14441063,
+    "sha256": "70c21dbece1deda180406128e329554cd8295301ca556067a9e62cccedf78766",
+    "downloaded_at": "2026-12-02T17:38:44+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.05.tif.gz",
+    "bytes": 14502395,
+    "sha256": "5e4de170db0db02d1cee2df26f8559a34f71fb3e094ef533e0021cde73d7b80c",
+    "downloaded_at": "2026-12-02T17:38:50+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.06.tif.gz",
+    "bytes": 14585525,
+    "sha256": "cdfd5c9a3b8a87af3bc0532de3212d233cf75d6eead6f3cecd770add4bdca2e0",
+    "downloaded_at": "2026-12-02T17:38:33+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.07.tif.gz",
+    "bytes": 14620388,
+    "sha256": "0daea85cce33543e5df812f6127ad55f5c6b625289f97f6bf98c80dae94c47f1",
+    "downloaded_at": "2026-12-02T17:38:28+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.08.tif.gz",
+    "bytes": 14594978,
+    "sha256": "ad5442b571af8b8ec98dfad232fbe30dd88a07321e09f530611ca6bd968b52e0",
+    "downloaded_at": "2026-12-02T17:38:39+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.09.tif.gz",
+    "bytes": 14568063,
+    "sha256": "0ecda278d4e7c557062862c25c5180f32cc3978385c1638e89bd25853b05493f",
+    "downloaded_at": "2026-12-02T17:38:43+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.10.tif.gz",
+    "bytes": 14525620,
+    "sha256": "e0022ca1f7fd4cd9671b55be0c5f813b029345628bc114fa671c9a76a8cdc47a",
+    "downloaded_at": "2026-12-02T17:38:47+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.11.tif.gz",
+    "bytes": 14543764,
+    "sha256": "efee73ef2f202c77f6842b866abb6709f4812f89a440d8bc991d16c5730d34f8",
+    "downloaded_at": "2026-12-02T17:39:13+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2015.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2015.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2015.12.tif.gz",
+    "bytes": 14570760,
+    "sha256": "d3f5e590bb8a015f2ed04fe2af9489c9d9a6da038b574a3674a87d9f8b49d5d1",
+    "downloaded_at": "2026-12-02T17:39:01+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.01.tif.gz",
+    "bytes": 14426968,
+    "sha256": "a2d0b925467a429ca5a332e90d744c8df08597fc1f45cd45bbf27d89054aea07",
+    "downloaded_at": "2026-12-02T17:39:12+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.02.tif.gz",
+    "bytes": 14539188,
+    "sha256": "777545e2094e228ddcbe157b910bf54741a3ad6cfd973b8b4897715a2a411dfd",
+    "downloaded_at": "2026-12-02T17:38:59+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.03.tif.gz",
+    "bytes": 14473092,
+    "sha256": "64463bba57602de8ce267e370d79864ff1b97b729d2b307eefd5ea7b3f74d087",
+    "downloaded_at": "2026-12-02T17:38:58+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.04.tif.gz",
+    "bytes": 14438127,
+    "sha256": "1f5dfee38b5b70cfc2cfc1d47f23c5717084f2643b21a837300f74bcdc66d05b",
+    "downloaded_at": "2026-12-02T17:39:07+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.05.tif.gz",
+    "bytes": 14477589,
+    "sha256": "6f5d4ab27f2e7c5769b85faead13a9338fcbcf40b767f401a2ce79552ed8a6bb",
+    "downloaded_at": "2026-12-02T17:39:08+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.06.tif.gz",
+    "bytes": 14554008,
+    "sha256": "b84567cf1626c1ba9e440e6bb7bf547f9df1f3e175703e93efcfc4326ef8184f",
+    "downloaded_at": "2026-12-02T17:39:28+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.07.tif.gz",
+    "bytes": 14611226,
+    "sha256": "880445dc4b944a9ce8825a3acd04f3e0119862a8228598eb4bbb471f515a1c8d",
+    "downloaded_at": "2026-12-02T17:39:47+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.08.tif.gz",
+    "bytes": 14610433,
+    "sha256": "d4731c5d6f24d609d829cf64b6f598dce71c1686fa4c15e4bbb74b7d79d0b00d",
+    "downloaded_at": "2026-12-02T17:39:19+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.09.tif.gz",
+    "bytes": 14566140,
+    "sha256": "87e53c433f12c866bb9b9fe6e6afde493ff78d1a81062d8386116b40514186e7",
+    "downloaded_at": "2026-12-02T17:39:56+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.10.tif.gz",
+    "bytes": 14528828,
+    "sha256": "d9f843a87ceadafb9484d74dec1c5440f8401c325154f86878689f01767c392d",
+    "downloaded_at": "2026-12-02T17:39:24+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.11.tif.gz",
+    "bytes": 14537810,
+    "sha256": "19eebb32cb9eb83c08676ee88b1c18612f5f2cfbd43a80d6a75732110d580b9e",
+    "downloaded_at": "2026-12-02T17:39:38+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2016.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2016.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2016.12.tif.gz",
+    "bytes": 14528816,
+    "sha256": "6bde9e115d095147f11a5dcf861b4346ad0c50e66749fc6a55dd369ca486727d",
+    "downloaded_at": "2026-12-02T17:39:36+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.01.tif.gz",
+    "bytes": 14425533,
+    "sha256": "5f1a90994ee34f0d98e5a69e3a9c8c493a50476b22eee54a73c41fa0d6763627",
+    "downloaded_at": "2026-12-02T17:39:38+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.02.tif.gz",
+    "bytes": 14507198,
+    "sha256": "a8d567cbff2e2b7972f7c88e1814389e50d98e9b10187aa85d056316edac6ce1",
+    "downloaded_at": "2026-12-02T17:39:37+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.03.tif.gz",
+    "bytes": 14486453,
+    "sha256": "d4508cdef03cb000640965092167dddeee43111c0d78f9d098b45243846808bc",
+    "downloaded_at": "2026-12-02T17:39:48+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.04.tif.gz",
+    "bytes": 14464122,
+    "sha256": "6656c078de3d5faaf74818b7c4c59752ca756b145d4f8f4b716eba8d2362362d",
+    "downloaded_at": "2026-12-02T17:39:57+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.05.tif.gz",
+    "bytes": 14506246,
+    "sha256": "08659e342edc9598a2480255c828b6394d000c6b54a28dd23d8d734faba18409",
+    "downloaded_at": "2026-12-02T17:39:59+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.06.tif.gz",
+    "bytes": 14561683,
+    "sha256": "5d2a67f067db05fa650e9f43beee4de113926bd44424469fb1b9ac4943c390d2",
+    "downloaded_at": "2026-12-02T17:40:10+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.07.tif.gz",
+    "bytes": 14604198,
+    "sha256": "f9421c4ee1bec883b1268f21936ccf20d32a22eec12fdf41a46c86ffef01e2da",
+    "downloaded_at": "2026-12-02T17:39:59+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.08.tif.gz",
+    "bytes": 14611514,
+    "sha256": "f33d60da664b4fc2c493f453b23610007b5c51c08e90502756685ff5d034bef8",
+    "downloaded_at": "2026-12-02T17:40:09+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.09.tif.gz",
+    "bytes": 14550990,
+    "sha256": "abb03bdba0b08ec780ae3d766b6216cbdd8f0a1bedf49ed92e1748f1ab2fe8c4",
+    "downloaded_at": "2026-12-02T17:40:26+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.10.tif.gz",
+    "bytes": 14530476,
+    "sha256": "f571e650d650358b506732d0f1a3c867079fe6f6fc0e54797f0d33828ff46779",
+    "downloaded_at": "2026-12-02T17:40:31+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.11.tif.gz",
+    "bytes": 14515791,
+    "sha256": "a964bdfd57b664b003fbdb14a6600d0553260593d20592df3428d5fc95f5a8c5",
+    "downloaded_at": "2026-12-02T17:40:10+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2017.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2017.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2017.12.tif.gz",
+    "bytes": 14525803,
+    "sha256": "3f5af1779c9f90f65e79c618b480a64bde7e98c297cb04c331dc3ac279d3452e",
+    "downloaded_at": "2026-12-02T17:40:18+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.01.tif.gz",
+    "bytes": 14495458,
+    "sha256": "6acfa5c47b9fd9cdd61f0c9a55709da370b99f92e9e5e78d367cf06761c43b49",
+    "downloaded_at": "2026-12-02T17:40:21+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.02.tif.gz",
+    "bytes": 14559203,
+    "sha256": "2041791e8ac9e6df306833d9f9156c538c44036dc40dc94c529528f8c3a79aa8",
+    "downloaded_at": "2026-12-02T17:40:29+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.03.tif.gz",
+    "bytes": 14516401,
+    "sha256": "0501addb245c29205c41a0f3911535d25bb8de81eaaa28cdeb40682eb0c2ee73",
+    "downloaded_at": "2026-12-02T17:40:41+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.04.tif.gz",
+    "bytes": 14497653,
+    "sha256": "5b0c9d12c1e0139198eacd68a356aa5913f58eaa0e1baf4a57cbbd14fba88a98",
+    "downloaded_at": "2026-12-02T17:40:35+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.05.tif.gz",
+    "bytes": 14541934,
+    "sha256": "709077e75c21070cd7d1f5c84c0c167091897760aaf8b19b2b1deae0d116dc59",
+    "downloaded_at": "2026-12-02T17:40:33+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.06.tif.gz",
+    "bytes": 14637823,
+    "sha256": "fc77258240c7d198acfdb2f30494d4b394fb904d9b4e3e0e753bf2c0dcade1fa",
+    "downloaded_at": "2026-12-02T17:40:53+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.07.tif.gz",
+    "bytes": 14666866,
+    "sha256": "4139c23364b3771a6ea8dda79540db7cc0df7e2addfcac68776c6d33f81ed9e2",
+    "downloaded_at": "2026-12-02T17:40:58+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.08.tif.gz",
+    "bytes": 14660802,
+    "sha256": "0ecce9bf33c3e170fc1e31e45edf2badcf54951bde7ef8a3f41474a363d76374",
+    "downloaded_at": "2026-12-02T17:40:47+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.09.tif.gz",
+    "bytes": 14627815,
+    "sha256": "4965d06f5f0b911e5b89957595f3ae8487a5f38ac69d78fcf7ba4c2fe52c72ca",
+    "downloaded_at": "2026-12-02T17:40:43+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.10.tif.gz",
+    "bytes": 14574243,
+    "sha256": "ca6a1b134eef861f469de86c56991b6ca3138006ae9f5505e95597b39ed0d7d9",
+    "downloaded_at": "2026-12-02T17:41:18+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.11.tif.gz",
+    "bytes": 14596603,
+    "sha256": "f9bde73c7fdab4cc805bf21e5ece264d5894df0e64c21c559433e535814d7c8a",
+    "downloaded_at": "2026-12-02T17:41:21+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2018.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2018.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2018.12.tif.gz",
+    "bytes": 14585410,
+    "sha256": "e0031593c777ccd9131706049e151781bd39945a551410b9d7f6e8c38300c15e",
+    "downloaded_at": "2026-12-02T17:41:07+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.01.tif.gz",
+    "bytes": 14510259,
+    "sha256": "11c5f3d11560c1f59693685a915d7cb86ecf5e4e6054c052dda367174251519f",
+    "downloaded_at": "2026-12-02T17:40:55+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.02.tif.gz",
+    "bytes": 14572250,
+    "sha256": "26a8923cf617dedaa11bf107b588ba0cb39c7a7c1e786858d063fea23fba6a32",
+    "downloaded_at": "2026-12-02T17:41:07+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.03.tif.gz",
+    "bytes": 14534197,
+    "sha256": "b11f97f2c5d10f4bcbe3f9678623c95bba8f335856c82cefbd00d8a467f118b6",
+    "downloaded_at": "2026-12-02T17:41:14+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.04.tif.gz",
+    "bytes": 14506474,
+    "sha256": "5924d98a96f44b2f10d6fa5b35a6081d91a025e0d05146d9235533ad1d563e21",
+    "downloaded_at": "2026-12-02T17:41:07+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.05.tif.gz",
+    "bytes": 14542471,
+    "sha256": "d06f9ae4b2a0427f4411fc529f88e1a018baae26bb2e80704009d16564d054b5",
+    "downloaded_at": "2026-12-02T17:41:26+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.06.tif.gz",
+    "bytes": 14626321,
+    "sha256": "aed38356d3893a8c4c3835ba552899e9594541072851e0cba44c5811bf24b924",
+    "downloaded_at": "2026-12-02T17:41:26+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.07.tif.gz",
+    "bytes": 14664308,
+    "sha256": "7708d518692b29646f043ace2b03549571119acf2b73aebc5c79ae2672f5ddad",
+    "downloaded_at": "2026-12-02T17:41:27+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.08.tif.gz",
+    "bytes": 14654909,
+    "sha256": "12e0ad33a2262d86202894934e93e9e3b66796be5f69bac81150781bc5066d58",
+    "downloaded_at": "2026-12-02T17:41:36+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.09.tif.gz",
+    "bytes": 14617839,
+    "sha256": "58b48ebdc53fdabf1371c74b1cbb399b0bc3dd9c718615235caafa49634489ca",
+    "downloaded_at": "2026-12-02T17:41:32+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.10.tif.gz",
+    "bytes": 14572246,
+    "sha256": "4edc5b13dff8bce916be6020021bc4fb3564b64bfb0f964051638c6358121184",
+    "downloaded_at": "2026-12-02T17:42:02+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.11.tif.gz",
+    "bytes": 14585643,
+    "sha256": "b6eafbbeddc2cb5497190825e077505b457030c60bb087ca84c8a3fbbdd1cbfb",
+    "downloaded_at": "2026-12-02T17:41:44+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2019.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2019.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2019.12.tif.gz",
+    "bytes": 14594203,
+    "sha256": "b742d1b21d79f4b28cdb44a0688c1f5133805e6d1b7049eaedbc18837e88e061",
+    "downloaded_at": "2026-12-02T17:42:02+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.01.tif.gz",
+    "bytes": 14474246,
+    "sha256": "a143b62598bc48b5f6deda7604afa66df76fd2534896108da771ee869e9f0395",
+    "downloaded_at": "2026-12-02T17:41:45+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.02.tif.gz",
+    "bytes": 14550346,
+    "sha256": "45acbcafc2c88abd1c5c18487ed4c5615241beef768dbad25eca3b1f7c410280",
+    "downloaded_at": "2026-12-02T17:41:51+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.03.tif.gz",
+    "bytes": 14504705,
+    "sha256": "28b0529c4fde1b86e790b2e1b7446adc56d707e966a9719863784b68f85a39c2",
+    "downloaded_at": "2026-12-02T17:41:48+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.04.tif.gz",
+    "bytes": 14478524,
+    "sha256": "2fe70705b96f8facdfeb999528510bed7463f701f4762fe6dbc2ec76c57c8e11",
+    "downloaded_at": "2026-12-02T17:42:12+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.05.tif.gz",
+    "bytes": 14540160,
+    "sha256": "4495bd133caecdcb6c1c4bafb09de408df75a76d82431898437a7533107e14e8",
+    "downloaded_at": "2026-12-02T17:42:21+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.06.tif.gz",
+    "bytes": 14630014,
+    "sha256": "7a97b6b327c6b43e1e798496b4a38a3ae7d0e7fd0a1dec0171e9b44221a19171",
+    "downloaded_at": "2026-12-02T17:41:59+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.07.tif.gz",
+    "bytes": 14655197,
+    "sha256": "2977d678da2b319f4c822016e7e998c18d11cdc7ba4cd9b70cc204bc3fb78e23",
+    "downloaded_at": "2026-12-02T17:42:04+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.08.tif.gz",
+    "bytes": 14666986,
+    "sha256": "57b0ed8a4a3874c224b879d5e5b573aed0ceb881f80aa69186491d77b3104761",
+    "downloaded_at": "2026-12-02T17:42:09+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.09.tif.gz",
+    "bytes": 14619128,
+    "sha256": "00615c702eacf226dff1dafb13d0f26f46b175aa75ef07c2a251109e2941ea10",
+    "downloaded_at": "2026-12-02T17:42:49+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.10.tif.gz",
+    "bytes": 14585662,
+    "sha256": "aa4d3362f28c185e3ef032771815298ebe4ec72e3d0413289b4d0063a52c6a6e",
+    "downloaded_at": "2026-12-02T17:42:33+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.11.tif.gz",
+    "bytes": 14559726,
+    "sha256": "82f2f0908660dc02da5dd41eb760f0d4d274ae7693314019e1f4d8a187ef19cd",
+    "downloaded_at": "2026-12-02T17:42:14+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2020.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2020.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2020.12.tif.gz",
+    "bytes": 14582861,
+    "sha256": "8919c91c2547e22b5a9937a8d3fe5614c293b99e9be90e7dd595ec5675a0fe34",
+    "downloaded_at": "2026-12-02T17:42:29+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.01.tif.gz",
+    "bytes": 14474905,
+    "sha256": "0a1c29f63795df4ece37a5ff2e70de79c1be037ec7713a9077a03b2f106c56d4",
+    "downloaded_at": "2026-12-02T17:42:31+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.02.tif.gz",
+    "bytes": 14560615,
+    "sha256": "4d1882c69124368a4b8af3efced2e5615f63f634feab6e0a2cde5165c194682a",
+    "downloaded_at": "2026-12-02T17:42:24+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.03.tif.gz",
+    "bytes": 14502445,
+    "sha256": "12dfdfab191ef60b6aaf8cd14e969751767907a7b8f65a18b582fd0ac29c81a2",
+    "downloaded_at": "2026-12-02T17:42:43+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.04.tif.gz",
+    "bytes": 14507826,
+    "sha256": "cf3b58ecb9201afab0d47881c4526b1d66baf54f2c9e0da21fe5b718123db882",
+    "downloaded_at": "2026-12-02T17:42:43+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.05.tif.gz",
+    "bytes": 14542899,
+    "sha256": "20ad94c54968ae59235b2d352a022f32fe8124add4ed02d74e9e34f73ccb6439",
+    "downloaded_at": "2026-12-02T17:42:52+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.06.tif.gz",
+    "bytes": 14626652,
+    "sha256": "df87fa9c8572b51109aff3717b0e18319c08cb20adc291bfd6004828dd52a1c8",
+    "downloaded_at": "2026-12-02T17:42:45+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.07.tif.gz",
+    "bytes": 14661491,
+    "sha256": "83ed74812ed423fc1a6e9bb1675e92405d2bba9f963ef5d9f6b20d088baaa112",
+    "downloaded_at": "2026-12-02T17:42:44+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.08.tif.gz",
+    "bytes": 14648834,
+    "sha256": "2ff67c024f10987b7433e6a1ca44d77b685313f356ec11872345eb89b11b7d33",
+    "downloaded_at": "2026-12-02T17:43:21+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.09.tif.gz",
+    "bytes": 14632044,
+    "sha256": "af7d1fcfbf5e405526358490600a94203f56463420b10760a6c334b9307b54b9",
+    "downloaded_at": "2026-12-02T17:43:02+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.10.tif.gz",
+    "bytes": 14568544,
+    "sha256": "b84088451b2693eaeb7d942d8fa669ecbdc5cfa6e12cb6ba7f6832214cd2269e",
+    "downloaded_at": "2026-12-02T17:43:06+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.11.tif.gz",
+    "bytes": 14581567,
+    "sha256": "b1344167d74c7363d9b62822f1fd3b6d6f99ce699f4dca2444cdea8f26a03233",
+    "downloaded_at": "2026-12-02T17:43:12+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2021.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2021.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2021.12.tif.gz",
+    "bytes": 14591021,
+    "sha256": "79c15e5fe2a691a73d0b0d7714bc8b78bcb40abbde7049496f128bfb1cd451af",
+    "downloaded_at": "2026-12-02T17:43:09+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.01.tif.gz",
+    "bytes": 14474572,
+    "sha256": "4c4edbcb92433bba4e300b19507e87c219e58092a5a21caea1e89eea1e68bfec",
+    "downloaded_at": "2026-12-02T17:43:03+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.02.tif.gz",
+    "bytes": 14576256,
+    "sha256": "700408ba0a8f73053c7ec195688e185c36928f2343eacb97ce8dbfce79d85a5a",
+    "downloaded_at": "2026-12-02T17:43:16+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.03.tif.gz",
+    "bytes": 14538682,
+    "sha256": "997c92e5d0a8a17c9a460deee6ce3127510ca83cae4f2e9bc5812aba8a13731e",
+    "downloaded_at": "2026-12-02T17:43:37+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.04.tif.gz",
+    "bytes": 14508968,
+    "sha256": "ba5b689ca4d72679cd2514dec71963260b3b6f5b888e69cd6023073369ed7f28",
+    "downloaded_at": "2026-12-02T17:43:20+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.05.tif.gz",
+    "bytes": 14551058,
+    "sha256": "1c3752f3a0e1a9a69be1002809ef15c7382b8429c6a16dd0192bec9f43671c63",
+    "downloaded_at": "2026-12-02T17:43:33+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.06.tif.gz",
+    "bytes": 14623884,
+    "sha256": "d4dad8a67693294812e13ac1d93dcb00a2140716ed229f3c71daf2b1412ce751",
+    "downloaded_at": "2026-12-02T17:43:28+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.07.tif.gz",
+    "bytes": 14669139,
+    "sha256": "d23a8dc0e76d3d60693a872d29e64b0ce0c9bb50294c28b79bee8d9b3fd8a28e",
+    "downloaded_at": "2026-12-02T17:43:32+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.08.tif.gz",
+    "bytes": 14647247,
+    "sha256": "3f3b9c4d206449617afa0cd950b65b6f16767a0e6de961836cad1bd540cfe26a",
+    "downloaded_at": "2026-12-02T17:43:30+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.09.tif.gz",
+    "bytes": 14617828,
+    "sha256": "e49def0e05e09dbae448f66477ffd36e5f5d16e3e24ad00a1b4565a750455a0f",
+    "downloaded_at": "2026-12-02T17:43:59+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.10.tif.gz",
+    "bytes": 14588874,
+    "sha256": "6ff4040abd5ed016ae427aaa14aa24d9768881dabd89cd4a55a52b0d840c51f9",
+    "downloaded_at": "2026-12-02T17:43:47+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.11.tif.gz",
+    "bytes": 14581202,
+    "sha256": "14b12507434e9caa6d1845083c740ef1389af46757daad28232230ae1b07c52e",
+    "downloaded_at": "2026-12-02T17:43:57+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2022.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2022.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2022.12.tif.gz",
+    "bytes": 14578630,
+    "sha256": "a2d1aac2f20bd2f11ab19e9fd7733484c2d6255d9d8adab485ec7cd4553411cb",
+    "downloaded_at": "2026-12-02T17:43:46+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.01.tif.gz",
+    "bytes": 14489865,
+    "sha256": "3fe59c6f5a68ae0f8e805ff64e67ac72aff4057e3ddac98f4e398b9753622ee0",
+    "downloaded_at": "2026-12-02T17:44:03+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.02.tif.gz",
+    "bytes": 14584312,
+    "sha256": "dfcc4894ca682d7d47c22f62b62df403b55bd9608912712f15a405051ec52913",
+    "downloaded_at": "2026-12-02T17:43:47+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.03.tif.gz",
+    "bytes": 14530239,
+    "sha256": "fb76328768d806ae2bcfc271d3b34caff92f07cb7e1efd6b6926e194b836825e",
+    "downloaded_at": "2026-12-02T17:43:58+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.04.tif.gz",
+    "bytes": 14489296,
+    "sha256": "252b6c15e12d510d3556411905a88ce9adbc749bce00329a2794350b269b63c4",
+    "downloaded_at": "2026-12-02T17:44:03+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.05.tif.gz",
+    "bytes": 14539570,
+    "sha256": "aa7c4221614e22d70af075535492327cb4de2b578dbaf239d329344b927c2f9f",
+    "downloaded_at": "2026-12-02T17:44:17+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.06.tif.gz",
+    "bytes": 14619113,
+    "sha256": "b898da1e49b6960d17663b6a34a83e47d929eb92336679c67ff4dc985db07675",
+    "downloaded_at": "2026-12-02T17:44:15+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.07.tif.gz",
+    "bytes": 14688530,
+    "sha256": "ada7dcbb93bb0bdb7cb3ec03ac3e32eda46e708574a2cb3f97d74f2af00ed16c",
+    "downloaded_at": "2026-12-02T17:44:36+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.08.tif.gz",
+    "bytes": 14656237,
+    "sha256": "e76c3da8f411dcc784d4921fb0d6b799999104213d9b4ed5541fad3dffdfa3ef",
+    "downloaded_at": "2026-12-02T17:44:37+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.09.tif.gz",
+    "bytes": 14608708,
+    "sha256": "0ec6309e9ef88d6db54000ddef268f8134e061436689d35d769a8a8bf7ea0f36",
+    "downloaded_at": "2026-12-02T17:44:29+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.10.tif.gz",
+    "bytes": 14586211,
+    "sha256": "9f818dc324212e2832ad6abb54819b598cb4fcc92c1b3029bd5fd545b12d04c3",
+    "downloaded_at": "2026-12-02T17:44:15+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.11.tif.gz",
+    "bytes": 14589662,
+    "sha256": "0b00019ad160e75dfe495cb74b7ddceacfea02e126323c1a07ac982610bbb73b",
+    "downloaded_at": "2026-12-02T17:44:27+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2023.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2023.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2023.12.tif.gz",
+    "bytes": 14597702,
+    "sha256": "ebfd5b474246be52389c620c48e8f2be9357f69df2b2c7b0dd0ece99ffaa92e0",
+    "downloaded_at": "2026-12-02T17:44:39+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.01.tif.gz",
+    "bytes": 14493531,
+    "sha256": "c2087dfdd414ef85884f3d1e815c18b221b370d4f0d647f0f9b8ef4934a9e5b8",
+    "downloaded_at": "2026-12-02T17:44:32+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.02.tif.gz",
+    "bytes": 14554620,
+    "sha256": "e3fe9cfe287469d48c43c9b1ac937d98a5cf0789cbeeabbb039d41bb1f0498c3",
+    "downloaded_at": "2026-12-02T17:44:37+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.03.tif.gz",
+    "bytes": 14547981,
+    "sha256": "e5e7ee33fbb73ec33fc3db342705870222af98626322e766e5aeb411c67642d5",
+    "downloaded_at": "2026-12-02T17:44:50+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.04.tif.gz",
+    "bytes": 14515579,
+    "sha256": "ac27216dfcf81d23dd893995493d2a1f37ca53ffb18a40b1a57781280a3b2830",
+    "downloaded_at": "2026-12-02T17:45:11+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.05.tif.gz",
+    "bytes": 14569745,
+    "sha256": "b5b17e726234010044f7e87056086a814e9224e7766fbf4cfec83a0e025d71ee",
+    "downloaded_at": "2026-12-02T17:45:06+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.06.tif.gz",
+    "bytes": 14621552,
+    "sha256": "845ba07f95b46b7d60162d21b3cb2caba3ed3d9670ef74f58f8b8a0f0192ff8c",
+    "downloaded_at": "2026-12-02T17:44:53+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.07.tif.gz",
+    "bytes": 14660389,
+    "sha256": "21041db5693c47b90dcbab98d23cbbe57dd80dd7c1d10b2ab81c953844dac48a",
+    "downloaded_at": "2026-12-02T17:44:51+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.08.tif.gz",
+    "bytes": 14648217,
+    "sha256": "0b9033c375d4c94870778090eb2b143653a375983f9fcd6f6f528dc2292507cb",
+    "downloaded_at": "2026-12-02T17:44:54+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.09.tif.gz",
+    "bytes": 14632886,
+    "sha256": "9e92acc8248408806e226be4b07d53264df4f0aa61dc16d01fa508c0c2887703",
+    "downloaded_at": "2026-12-02T17:45:12+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.10.tif.gz",
+    "bytes": 14571212,
+    "sha256": "3189273dcb62d4d59535d4b042cd1ba55d670dae593b598950e781884c74135a",
+    "downloaded_at": "2026-12-02T17:45:24+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.11.tif.gz",
+    "bytes": 14579254,
+    "sha256": "721e98b29dad7d42fbf9298b6958c009bc890461504bfec50d31e67e31596acd",
+    "downloaded_at": "2026-12-02T17:45:08+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2024.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2024.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2024.12.tif.gz",
+    "bytes": 14588182,
+    "sha256": "9344bfe6308076d8b8f5469594aba43810dc69056f3eeeb4ea205dc1ed38c99f",
+    "downloaded_at": "2026-12-02T17:45:03+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.01.tif.gz",
+    "bytes": 14457958,
+    "sha256": "d2e84b008f39d21928325350290b6a3f383422248d96f9631980b63ef08823e1",
+    "downloaded_at": "2026-12-02T17:45:24+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.02.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.02.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.02.tif.gz",
+    "bytes": 14595139,
+    "sha256": "70e4c6dd30c62f3d8607dd89f7a2b0d9217f08cd674e1fb8cc14ca8d475142e0",
+    "downloaded_at": "2026-12-02T17:45:38+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.03.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.03.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.03.tif.gz",
+    "bytes": 14521589,
+    "sha256": "3f8388e448d6ee8046f1a1b2f1433ae41e47e3341b1742c0c5f0a235f266fcb6",
+    "downloaded_at": "2026-12-02T17:45:23+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.04.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.04.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.04.tif.gz",
+    "bytes": 14504812,
+    "sha256": "53741c34336253322e2bcd3656673f373b7f791a9f8cdf214b2f067b0eb40bb3",
+    "downloaded_at": "2026-12-02T17:45:33+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.05.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.05.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.05.tif.gz",
+    "bytes": 14570173,
+    "sha256": "eee4a9d8696c18b27e862465ccde4a935cd85739dfe55fa37f2b51a41dbe454b",
+    "downloaded_at": "2026-12-02T17:45:29+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.06.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.06.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.06.tif.gz",
+    "bytes": 14640896,
+    "sha256": "90190bb427ee57092e5baa7232555b3fc853b585241a3ae387ec139c0236933d",
+    "downloaded_at": "2026-12-02T17:45:40+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.07.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.07.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.07.tif.gz",
+    "bytes": 14663416,
+    "sha256": "68576dc74fc9e23ace0d8e17a78e4c08b7e37bc3599e2f1bac4d8f602f021b0b",
+    "downloaded_at": "2026-12-02T17:45:35+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.08.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.08.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.08.tif.gz",
+    "bytes": 14651786,
+    "sha256": "cb657688e0d820a9f7155661c728f40ef736e73ccab386306a592673dcf2a109",
+    "downloaded_at": "2026-12-02T17:45:52+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.09.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.09.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.09.tif.gz",
+    "bytes": 14617187,
+    "sha256": "275bd270b7932d3194d71622554428489781aaba7b1d9254dd93876c57e911d4",
+    "downloaded_at": "2026-12-02T17:45:50+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.10.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.10.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.10.tif.gz",
+    "bytes": 14583699,
+    "sha256": "000a14e4bb6c235d639c06135896db5fc4ef6fa0719bd65507b95b47cd6ca561",
+    "downloaded_at": "2026-12-02T17:45:43+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.11.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.11.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.11.tif.gz",
+    "bytes": 14602803,
+    "sha256": "f43ad01b546c1bbbdd78a05557b5780ff96351b4f6edacb2dbe81dd7f76c0277",
+    "downloaded_at": "2026-12-02T17:45:48+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2025.12.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2025.12.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2025.12.tif.gz",
+    "bytes": 14589610,
+    "sha256": "818817a6051fae7fe2a7b75348882bc3bd70784f59d82951080c904ae90fa80c",
+    "downloaded_at": "2026-12-02T17:47:55+00:00"
+  },
+  "data/raw/chirps/chirps-v2.0.2026.01.tif.gz": {
+    "file": "data/raw/chirps/chirps-v2.0.2026.01.tif.gz",
+    "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/chirps-v2.0.2026.01.tif.gz",
+    "bytes": 14489492,
+    "sha256": "4df4bc375b10def9f44048dceedd7be9d0d1aa33c5395f69e0e352c881a2a2f5",
+    "downloaded_at": "2026-12-02T17:49:22+00:00"
+  },
+  "data/raw/chirps/geoBoundaries-BOL-ADM0_simplified.geojson": {
+    "file": "data/raw/chirps/geoBoundaries-BOL-ADM0_simplified.geojson",
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BOL/ADM0/geoBoundaries-BOL-ADM0_simplified.geojson",
+    "bytes": 399446,
+    "sha256": "5478cd0f710c4fa68c64038de5cb1f040a3965a6875ac9b0f95314db77bbc8fd",
+    "downloaded_at": "2026-12-02T17:35:17+00:00"
+  },
   "data/raw/firms/viirs-snpp_2012_Bolivia.csv": {
     "file": "data/raw/firms/viirs-snpp_2012_Bolivia.csv",
     "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2012/viirs-snpp_2012_Bolivia.csv",

@@ -12,6 +12,8 @@ Rules (see the execution plan in the vault):
   with more, its count is missing (NaN), never 0.
 - ONI is monthly; each week takes the value of the month that contains its Thursday
   (the ISO-week convention). Lags are applied at modelling time, not here.
+- CHIRPS precipitation is monthly too and joins the same way. Its 3- and 6-month totals
+  are trailing sums over months, taken before the join.
 """
 
 from __future__ import annotations
@@ -20,12 +22,13 @@ from pathlib import Path
 
 import pandas as pd
 
-from fires.download import RAW, ROOT, read_oni
+from fires.download import RAW, ROOT, read_chirps, read_oni
 
 PROCESSED = ROOT / "data" / "processed" / "weekly.parquet"
 MAX_MISSING_DAYS = 2
 KEEP_TYPES = {0}
 DROP_CONFIDENCE = {"l"}
+PRECIP_WINDOWS = (3, 6)  # months
 
 
 def load_firms(paths: list[Path] | None = None) -> pd.DataFrame:
@@ -70,15 +73,33 @@ def to_weekly(daily: pd.DataFrame, max_missing_days: int = MAX_MISSING_DAYS) -> 
     return out
 
 
+def _thursday_month(weeks: pd.DatetimeIndex) -> pd.DatetimeIndex:
+    return (weeks + pd.Timedelta(days=3)).to_period("M").to_timestamp()
+
+
 def add_oni(weekly: pd.DataFrame, oni: pd.DataFrame) -> pd.DataFrame:
-    thursday_month = (weekly.index + pd.Timedelta(days=3)).to_period("M").to_timestamp()
     by_month = oni.set_index("month")["oni"]
-    return weekly.assign(oni=by_month.reindex(thursday_month).to_numpy())
+    return weekly.assign(oni=by_month.reindex(_thursday_month(weekly.index)).to_numpy())
+
+
+def precip_accumulations(chirps: pd.DataFrame) -> pd.DataFrame:
+    """Monthly precip_mm plus its trailing totals, indexed by month; the months must be consecutive."""
+    by_month = chirps.set_index("month")["precip_mm"].sort_index()
+    if not by_month.index.equals(pd.date_range(by_month.index[0], by_month.index[-1], freq="MS")):
+        raise ValueError("precipitation months are not consecutive")
+    totals = {f"precip_{n}m": by_month.rolling(n).sum() for n in PRECIP_WINDOWS}
+    return pd.DataFrame({"precip_mm": by_month, **totals})
+
+
+def add_precip(weekly: pd.DataFrame, chirps: pd.DataFrame) -> pd.DataFrame:
+    monthly = precip_accumulations(chirps).reindex(_thursday_month(weekly.index))
+    return weekly.assign(**{name: monthly[name].to_numpy() for name in monthly})
 
 
 def build() -> pd.DataFrame:
     weekly = to_weekly(daily_counts(load_firms()))
     weekly = add_oni(weekly, read_oni())
+    weekly = add_precip(weekly, read_chirps())
     PROCESSED.parent.mkdir(parents=True, exist_ok=True)
     weekly.to_parquet(PROCESSED)
     return weekly
