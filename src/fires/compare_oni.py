@@ -28,14 +28,15 @@ def comparison(fcs: dict[str, pd.DataFrame]) -> pd.DataFrame:
     """Long table: backtransform, eval_set, h, model, mae, rmse, bias, n, ratios.
 
     ``mae_ratio_vs_naive`` is against the seasonal naive count forecast; ``mae_ratio_vs_B``
-    is against B with the SAME back-transform. Targets are the common set of all three
-    models (same for every back-transform).
+    is against B with the SAME back-transform. Targets are the common set of all models in
+    ``fcs`` (same for every back-transform).
     """
     parts = []
     for bt, col in BACKTRANSFORMS.items():
         sub = {NAIVE: fcs[NAIVE]}
-        for m in (B, BONI):
-            sub[m] = fcs[m].assign(y_pred=fcs[m][col])
+        for m, fc in fcs.items():
+            if m != NAIVE:
+                sub[m] = fc.assign(y_pred=fc[col])
         t = comparison_table(sub, baseline=NAIVE)
         ref = t.loc[t["model"] == B, ["eval_set", "h", "mae"]].rename(columns={"mae": "mae_B"})
         t = t.merge(ref, on=["eval_set", "h"])
@@ -66,16 +67,17 @@ def dm_test(d: np.ndarray, h: int, step: int = ORIGIN_STEP) -> dict:
             "share_oni_better": float(np.mean(d > 0))}
 
 
-def dm_table(fcs: dict[str, pd.DataFrame], hs=(4, 12)) -> pd.DataFrame:
+def dm_table(fcs: dict[str, pd.DataFrame], hs=(4, 12), ref=B, new=BONI) -> pd.DataFrame:
+    """DM of ``new`` against ``ref``; ``share_oni_better`` is the share where ``new`` wins."""
     rows = []
     for bt, col in BACKTRANSFORMS.items():
         for es in EVAL_SETS:
             for h in hs:
-                a = eval_subset(fcs[B], es).query("h == @h").set_index("origin")
-                b = eval_subset(fcs[BONI], es).query("h == @h").set_index("origin")
+                a = eval_subset(fcs[ref], es).query("h == @h").set_index("origin")
+                b = eval_subset(fcs[new], es).query("h == @h").set_index("origin")
                 ea = (a["y_true"] - a[col]).abs()
                 eb = (b["y_true"] - b[col]).abs()
-                d = (ea - eb.reindex(ea.index)).dropna().to_numpy()  # > 0: B+ONI smaller error
+                d = (ea - eb.reindex(ea.index)).dropna().to_numpy()  # > 0: new smaller error
                 rows.append({"backtransform": bt, "eval_set": es, "h": h, **dm_test(d, h)})
     return pd.DataFrame(rows)
 
