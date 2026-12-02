@@ -19,6 +19,7 @@ from fires.models import (
     make_fourier_arima_oni_precip,
     seasonal_naive,
 )
+from fires.robustness import exclude_years
 
 # chosen on 2012-2020 only (results/precip_lag_selection.csv, lowest AIC)
 PRECIP_FEATURE, PRECIP_LAG_WEEKS = "precip_3m", 43
@@ -31,6 +32,11 @@ MODELS = {
     "fourier_arima012_oni": make_fourier_arima_oni(2, (0, 1, 2), "n", lag_weeks=ONI_LAG_WEEKS),
     "fourier_arima012_oni_precip": make_fourier_arima_oni_precip(
         2, (0, 1, 2), "n", PRECIP_FEATURE, PRECIP_LAG_WEEKS
+    ),
+    # same two models with 2019 and 2024 masked out of every training window
+    "fourier_arima012_excl_extreme": exclude_years(make_fourier_arima(2, (0, 1, 2), "n")),
+    "fourier_arima012_oni_excl_extreme": exclude_years(
+        make_fourier_arima_oni(2, (0, 1, 2), "n", lag_weeks=ONI_LAG_WEEKS)
     ),
 }
 
