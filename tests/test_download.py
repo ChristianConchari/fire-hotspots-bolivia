@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 import io
 import urllib.error
 from pathlib import Path

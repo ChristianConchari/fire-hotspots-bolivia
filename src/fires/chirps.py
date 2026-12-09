@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Area-average the global CHIRPS monthly rasters over a country polygon.
 
 CHIRPS v2.0 monthly GeoTIFFs are 0.05° grids of precipitation (mm/month) with

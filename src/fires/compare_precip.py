@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Gate 3 (part 2): seasonal naive vs B vs B+ONI vs B+ONI+precip. Primary forecast: the median
 back-transform (the metric is MAE); Duan and sigma2 are reported for the bias analysis.
 

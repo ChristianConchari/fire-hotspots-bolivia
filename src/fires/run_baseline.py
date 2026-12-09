@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Run a model through the backtest and write its forecasts and metrics.
 
 Usage:
@@ -11,6 +12,7 @@ import argparse
 import pandas as pd
 
 from fires.backtest import RESULTS, load_series, rolling_origin
+from fires.extra_models import ets_stl, lag_regression
 from fires.metrics import metrics_by_horizon
 from fires.models import (
     ONI_LAG_WEEKS,
@@ -26,6 +28,8 @@ PRECIP_FEATURE, PRECIP_LAG_WEEKS = "precip_3m", 43
 
 MODELS = {
     "seasonal_naive": seasonal_naive,
+    "ets_stl": ets_stl,
+    "lag_regression": lag_regression,
     "fourier_arma101": make_fourier_arima(2, (1, 0, 1), "c"),
     "fourier_arima012": make_fourier_arima(2, (0, 1, 2), "n"),
     # lag chosen on 2012-2020 only (results/oni_lag_selection.csv, lowest AIC)

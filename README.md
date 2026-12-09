@@ -1,5 +1,7 @@
 # fire-hotspots-bolivia
 
+Autor: Christian Ricardo Conchari Cabrera (a1504)
+
 Weekly forecasting of satellite fire hotspots in Bolivia (**NASA FIRMS, VIIRS S-NPP 375 m**, 2012–2025), testing how much **ENSO (NOAA ONI)** and **precipitation (CHIRPS v2.0)** add to a seasonal model.
 
 Built as the final project for *Time Series Analysis I* (Master of Artificial Intelligence, FIUBA / University of Buenos Aires). Models are dynamic harmonic regressions (Fourier terms + ARIMA errors) on `log1p(weekly hotspots)`, evaluated with a rolling-origin backtest of 63 origins (2021-01-04 → 2025-10-06) at horizons of 1–12 weeks.
@@ -53,6 +55,8 @@ The modelling sample runs from the week of 2012-01-23 to the week of 2025-12-29 
 | **B+ONI** | `fourier_arima012_oni` | B + ONI lagged 34 weeks |
 | B+ONI+precip | `fourier_arima012_oni_precip` | B+ONI + 3-month precipitation total (`precip_3m`) lagged 43 weeks |
 | B, B+ONI without 2019/2024 | `*_excl_extreme` | Same models, with 2019 and 2024 masked from every training window |
+| ETS-STL | `ets_stl` | STL (period 52) removes the seasonality; ETS(A,N,N) on the rest |
+| Lag regression | `lag_regression` | Least squares on lags 1–4 and 52 + 2 annual Fourier harmonics, recursive multi-step |
 
 ### Identification
 
@@ -119,6 +123,50 @@ The median forecast under-predicts: B's mean bias on all targets is −1.1k to �
 
 ---
 
+## Other model families: ETS-STL and lag regression
+
+- **ETS-STL:** the ETS form was chosen by AIC on 2012–2020 among (A,N,N), (A,A,N) and (A,Ad,N) ([results/ets_selection.csv](results/ets_selection.csv)). STL needs a gap-free series, so missing weeks are linearly interpolated inside each training window.
+- **Lag regression:** the number of recent lags (1, 2, 3, 4, 6 or 8) was chosen by BIC on 2012–2020 ([results/lag_order_selection.csv](results/lag_order_selection.csv)). Multi-step forecasts are **recursive**. Training rows with a missing target or lag are dropped; a missing lag at forecast time is replaced by the model's own one-step prediction.
+
+Both were added after the B and B+ONI results were known, and run through the same 63 origins.
+
+| All targets | MAE h=1 | MAE h=4 | MAE h=8 | MAE h=12 | Mean MAE | Mean RMSE | Mean MAE ratio |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Seasonal naive | 7,958 | 7,604 | 7,599 | 7,693 | 8,543 | 20,659 | 1.000 |
+| B | 3,758 | 3,935 | 4,456 | 4,710 | 4,404 | 10,866 | 0.521 |
+| **B+ONI** | **3,579** | **3,803** | **4,229** | **4,396** | **4,202** | **10,762** | **0.497** |
+| ETS-STL | 5,756 | 5,547 | 6,129 | 5,949 | 6,029 | 15,420 | 0.716 |
+| Lag regression | 3,591 | 4,530 | 5,030 | 5,061 | 4,883 | 13,236 | 0.577 |
+
+| Excluding 2024 | MAE h=1 | MAE h=4 | MAE h=8 | MAE h=12 | Mean MAE | Mean RMSE | Mean MAE ratio |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Seasonal naive | 6,453 | 5,875 | 5,868 | 5,953 | 6,798 | 17,221 | 1.000 |
+| B | 3,495 | 2,997 | 3,237 | 3,381 | 2,862 | 5,586 | 0.433 |
+| B+ONI | 3,480 | **2,913** | 3,063 | 3,190 | **2,749** | **5,448** | **0.417** |
+| ETS-STL | 4,082 | 3,013 | 3,072 | 3,137 | 3,349 | 6,391 | 0.501 |
+| Lag regression | **3,465** | 3,035 | **3,048** | **2,963** | 2,990 | 6,122 | 0.451 |
+
+All five are scored on identical targets. Every model beats seasonal naive on average; B+ONI has the lowest mean error in both sets. Every horizon is in [models_comparison.csv](results/metrics/models_comparison.csv). No Diebold-Mariano tests were run for the two new models.
+
+![MAE by horizon for the five models](results/figures/models_mae_by_horizon.png)
+
+### Simulated series
+
+Each family is fitted on the full 2012–2025 sample and simulated 5 times with Gaussian innovations and seed 2026. The paths are unconditional: they do not see the observed series after their starting point (the first week for B and ETS-STL, week 35 for B+ONI, which needs lagged ONI, and the first 52 weeks for the lag regression).
+
+- The **lag regression** paths stay in the observed range and reproduce the annual cycle.
+- **B, B+ONI and ETS-STL** have a unit root (d = 1, or a random-walk level), so the variance of a free-running path grows with time. They keep the seasonal shape but their level wanders far from the data, and the count scale explodes. This is a property of these specifications: they are usable for short-horizon forecasts, not as generators of 14-year histories.
+
+![Original and simulated series, B](results/figures/sim_fourier_arima012.png)
+
+![Original and simulated series, B+ONI](results/figures/sim_fourier_arima012_oni.png)
+
+![Original and simulated series, ETS-STL](results/figures/sim_ets_stl.png)
+
+![Original and simulated series, lag regression](results/figures/sim_lag_regression.png)
+
+---
+
 ## Documented negative results
 
 > [!IMPORTANT]
@@ -182,7 +230,7 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.12. All commands run from
 ```bash
 uv sync
 uv run pytest
-uv run ruff check src tests
+uv run ruff check
 ```
 
 ### 2. Rebuild the data (optional)
@@ -218,6 +266,10 @@ uv run python -m fires.robustness
 uv run python -m fires.diagnostics
 uv run python -m fires.spectral
 uv run python -m fires.plots
+
+# ETS-STL and lag regression: selection, backtests, five-model table and simulated series
+# (reads the seasonal_naive, B and B+ONI forecasts produced above or committed)
+uv run python -m fires.final_models
 ```
 
 Stationarity tables, ACF/PACF figures, the model grids and the identification residual plots come from the notebooks (written in Spanish):
@@ -270,6 +322,8 @@ fire-hotspots-bolivia/
 | `backtest.py` | Rolling-origin harness and back-transforms |
 | `metrics.py` | MAE, RMSE, bias, evaluation sets and common-target comparison |
 | `models.py` | Seasonal naive, Fourier terms, SARIMAX factories, lagged covariates with publication-delay masking |
+| `extra_models.py` | ETS-STL, lag regression, order selection and path simulation |
+| `final_models.py` | Five-model comparison and simulated-series figures |
 | `run_baseline.py` | Command-line entry point: runs one model through the backtest |
 | `eda.py` | Stationarity tests, seasonal-difference tests, ACF/PACF |
 | `grids.py` | Fourier-ARIMA and SARIMA grids, selection rule and residual plots |

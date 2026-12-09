@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Choose the ONI lag using only the identification sample (2012-2020). No backtest data.
 
 Every model (B and B+ONI at each candidate lag) is fitted on the SAME rows: weeks up to

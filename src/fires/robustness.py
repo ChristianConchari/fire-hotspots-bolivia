@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Sensitivity of B and B+ONI to the two extreme fire years, 2019 and 2024, in training.
 
 At every rolling origin the weeks of those calendar years (year of the week's Monday) are set

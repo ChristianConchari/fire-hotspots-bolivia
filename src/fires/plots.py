@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """First exploratory figures from the weekly table.
 
 Usage:

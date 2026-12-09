@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 import numpy as np
 import pandas as pd
 import pytest

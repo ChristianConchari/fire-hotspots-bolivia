@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Stationarity and ACF/PACF helpers for the identification step (phase 2).
 
 Diagnostics need gap-free series, so NaN weeks are linearly interpolated in log1p

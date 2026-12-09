@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Residual diagnostics of B and B+ONI: Ljung-Box (residuals and squares) and Engle's ARCH LM.
 
 Residuals are the one-step in-sample ones of ``models.one_step_residuals`` (burn-in and

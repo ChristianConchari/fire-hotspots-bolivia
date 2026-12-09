@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Model-selection grids for the Fourier-ARIMA / SARIMA baselines (phase 3)."""
 
 from __future__ import annotations

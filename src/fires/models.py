@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Forecasting models. Each is a ``fit_forecast(train, h) -> Series`` on the log1p scale."""
 
 from __future__ import annotations

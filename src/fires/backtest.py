@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Rolling-origin backtest shared by every model.
 
 A model is any callable ``fit_forecast(train: pd.Series, h: int) -> pd.Series``:
