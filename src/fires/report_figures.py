@@ -79,6 +79,11 @@ def _miles(ax: plt.Axes) -> None:
     ax.yaxis.set_major_formatter(lambda v, _: f"{v / 1000:,.0f}".replace(",", "."))
 
 
+def _coma(ax: plt.Axes) -> None:
+    """Decimal comma on the y axis."""
+    ax.yaxis.set_major_formatter(lambda v, _: f"{v:g}".replace(".", ",").replace("-", "\u2212"))
+
+
 def _save(fig: plt.Figure, name: str) -> None:
     FIGURES.mkdir(parents=True, exist_ok=True)
     fig.savefig(FIGURES / f"{name}.png", dpi=DPI, bbox_inches="tight")
@@ -128,6 +133,7 @@ def fig_acf_pacf(x: pd.Series) -> None:
             for k in (52, 104, 156):
                 ax.axvline(k, color=ORANGE, ls=":", lw=0.9)
             ax.set_ylabel(name)
+            _coma(ax)
         axes[0].set_title(f"ACF y PACF de y = log(1 + focos), 2012–2020 (n = {len(x)})")
         axes[0].plot([], [], color=ORANGE, ls=":", label="rezagos 52, 104 y 156")
         axes[0].fill_between([], [], color=BLUE, alpha=0.18, label="banda del 95 %")
@@ -179,7 +185,7 @@ def fig_simulation(y: pd.Series, paths: pd.DataFrame, label: str, color: str, na
         axes[1].set_ylim(0, cap)
         axes[1].annotate(
             f"eje recortado a 2 veces el máximo observado;\n"
-            f"{above:.1%} de los puntos simulados quedan por encima".replace(".", ","),
+            f"{above:.1%} de los puntos simulados quedan por encima".replace(".", ",").replace("%", " %"),
             xy=(0.01, 0.97), xycoords="axes fraction", va="top", fontsize=7.5, color=INK_2)
         axes[0].legend(loc="lower right", ncols=2)
         axes[0].set_title(f"Serie original y simulada: {label}")
@@ -247,6 +253,7 @@ def fig_residuals(e: pd.Series) -> None:
                      color=BLUE, markersize=3, vlines_kwargs={"colors": BLUE, "linewidth": 0.9})
             ax.set_xlabel("rezago (semanas)")
             ax.set_ylabel("autocorrelación")
+            _coma(ax)
         qqplot(z, line="45", ax=axes[1, 1], markersize=2,
                markerfacecolor=BLUE, markeredgecolor=BLUE)
         axes[1, 1].set_title("Gráfico Q-Q normal")
