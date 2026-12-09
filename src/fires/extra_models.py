@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """ETS on the STL-deseasonalised series and least-squares regression on lagged values.
 
 Both work on y = log1p(hotspots) and follow the ``fit_forecast(train, h)`` interface of

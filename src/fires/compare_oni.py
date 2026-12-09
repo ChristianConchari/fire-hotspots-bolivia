@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Gate 3 (part 1): seasonal naive vs model B vs B+ONI, median vs bias-corrected back-transform.
 
 Usage:

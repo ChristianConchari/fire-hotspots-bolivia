@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """ETS-STL and lag regression: order selection, backtest, five-model comparison and
 simulated series of every fitted model family.
 

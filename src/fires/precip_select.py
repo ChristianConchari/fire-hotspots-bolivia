@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Choose the precipitation feature and lag using only the identification sample (2012-2020).
 
 B, B+ONI (lag fixed by ``oni_select``) and every B+ONI+precip candidate are fitted on the SAME

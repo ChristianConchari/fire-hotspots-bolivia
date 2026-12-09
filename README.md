@@ -1,5 +1,7 @@
 # fire-hotspots-bolivia
 
+Autor: Christian Ricardo Conchari Cabrera (a1504)
+
 Weekly forecasting of satellite fire hotspots in Bolivia (**NASA FIRMS, VIIRS S-NPP 375 m**, 2012–2025), testing how much **ENSO (NOAA ONI)** and **precipitation (CHIRPS v2.0)** add to a seasonal model.
 
 Built as the final project for *Time Series Analysis I* (Master of Artificial Intelligence, FIUBA / University of Buenos Aires). Models are dynamic harmonic regressions (Fourier terms + ARIMA errors) on `log1p(weekly hotspots)`, evaluated with a rolling-origin backtest of 63 origins (2021-01-04 → 2025-10-06) at horizons of 1–12 weeks.

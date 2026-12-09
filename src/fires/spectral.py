@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Spectral analysis of y = log1p(hotspots), 2012-2025: raw periodogram and Welch PSD.
 
 The series is the 'full' sample of ``eda.identification_samples`` (interior outage weeks

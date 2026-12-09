@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Forecast accuracy metrics on the count scale.
 
 A forecast table is long: one row per (origin, target_week, h) with columns

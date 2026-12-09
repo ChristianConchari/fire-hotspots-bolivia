@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 import pandas as pd
 
 from fires.weekly import add_oni, daily_counts, to_weekly

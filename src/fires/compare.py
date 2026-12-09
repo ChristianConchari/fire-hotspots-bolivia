@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Gate 2 comparison: seasonal naive vs the two Fourier-ARIMA models.
 
 Usage:

@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Build the weekly modelling table from the raw downloads.
 
 Usage:

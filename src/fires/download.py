@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Download the raw data: FIRMS VIIRS S-NPP hotspots, the NOAA ONI index and CHIRPS rainfall.
 
 Usage:

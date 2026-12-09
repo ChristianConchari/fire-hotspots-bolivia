@@ -1,3 +1,4 @@
+# Author: Christian Ricardo Conchari Cabrera (a1504)
 """Run a model through the backtest and write its forecasts and metrics.
 
 Usage:
